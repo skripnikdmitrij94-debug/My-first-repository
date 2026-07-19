@@ -8,6 +8,7 @@ def divide(x, y):
     else:
         return x/y
 def power(x, y): return x**y
+def logarithm(x, base= math.e): return math.log(x, base)
 def calculator():   
     while True:
         operation=input("Enter operation, or exit to quit: ")
@@ -25,3 +26,6 @@ def calculator():
             print(divide(x, y))
         elif operation=="**":
             print(power(x, y))
+        elif operation=="log":
+            base=float(input("Enter base:"))
+            print(logarithm(x, base))
